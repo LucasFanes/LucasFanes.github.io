@@ -1,0 +1,37 @@
+@import './header.css';
+@import './sobre-mim.css';
+@import './jogos.css';
+
+body {
+    margin: 0;
+    font-family: 'Fira Sans', Arial, Helvetica, sans-serif;
+    color: #000;
+}
+
+h1, h2, h3, p {
+    margin: 0;
+    font-size: 2rem;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+html {
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0.75)),
+        url("./imagens/003.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+

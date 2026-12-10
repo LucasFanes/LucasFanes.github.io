@@ -1,0 +1,47 @@
+header {
+    padding: 0 0.5vw;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: clamp(0.5rem, 8vw, 15rem);
+    font-family: cursive;
+    color: #000;
+    text-shadow: 0.2rem 0.09rem 0.18rem rgb(0, 102, 255);
+}
+
+#nome {
+    align-self: center;
+}
+
+nav {
+    display: flex;
+}
+
+.header-menu {
+    display: flex;
+    gap: clamp(0.5rem, 5vw, 15rem);
+    line-height: 1.3;
+    font-size: 2rem;
+}
+
+.header-menu li {
+    display: flex;
+}
+
+.header-menu a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.header-menu li:hover,
+#nome:hover {
+    text-shadow: 0 0 0 transparent;
+    border-bottom: #000 solid 0.25rem;
+}
+
+@media (max-width: 800px) {
+    #nav1 {
+        display: none;
+    }
+}
