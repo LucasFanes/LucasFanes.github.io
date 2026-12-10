@@ -1,16 +1,18 @@
-#jogos {
-    background-color: #000000;
-    color: #fff;
+﻿#jogos {
+    background-color: var(--cor-secundaria);
+    color: var(--cor-clara);
     margin-top: 3rem;
     padding-top: 3rem;
     padding-bottom: 3rem;
+    border-top: 0.5rem solid var(--cor-destaque);
+    border-bottom: 0.5rem solid var(--cor-destaque);
 }
 
 #jogos-titulo {
-    color: rgb(229, 230, 230);
+    color: var(--cor-clara);
     font-size: 2rem;
     text-align: center;
-    background-color: #3687e4;
+    background-color: var(--cor-primaria);
     margin: 0 auto;
     max-width: 80rem;
     font-family: system-ui;
@@ -40,7 +42,7 @@
 }
 
 .jogos-item {
-    background-color: #3687e4;
+    background-color: var(--cor-primaria);
     display: grid;
     grid-template-rows: minmax(0, 1fr) auto;
     gap: 0.25rem;
@@ -83,13 +85,84 @@
     transform: scale(1.1);
     z-index: 2;
     position: relative;
-    background-color: rgb(229, 230, 230);
-    color: #3687e4;
-    border: 0.2rem #ff0101 solid;
+    background-color: var(--cor-clara);
+    color: var(--cor-primaria);
+    border: 0.2rem var(--cor-destaque) solid;
 }
 
 #jogos-titulo:hover {
-    background-color: rgb(229, 230, 230);
-    color: #3687e4;
+    background-color: var(--cor-clara);
+    color: var(--cor-primaria);
 }
 
+#artigo2 {
+    text-align: justify;
+    margin: 0 auto;
+    max-width: 150ch;
+    padding: 0 2rem;
+}
+
+#artigo2 h3 {
+    font-size: 1.7em;
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+#artigo2 p {
+    font-size: 1.5rem;
+    hyphens: none;
+    max-width: 80vw;
+    text-align: center;
+    hyphens: auto;
+}
+
+@media (width < 1200px) {
+
+    #jogos-titulo,
+    .jogos-container {
+        max-width: 90vw;
+    }
+
+    #jogos-titulo {
+        font-size: 1.25rem;
+    }
+
+    .jogos-container {
+        grid-template-columns: 1fr;
+        padding: 0;
+    }
+
+    #jogos-lista {
+        grid-template-rows: none;
+        contain: none;
+    }
+
+    #jogos-lista .jogos-item img {
+        position: static;
+        height: 12rem;
+        aspect-ratio: 3 / 2;
+        object-fit: cover;
+    }
+
+    #jogos-lista .jogos-item:not(#sonic),
+    .jogos-container > .jogos-item {
+        display: none;
+    }
+
+    #artigo2 {
+        max-width: 90vw;
+    }
+
+    #artigo2 h3 {
+        font-size: 1.3rem;
+    }
+    #artigo2 p {
+        font-size: 1.1rem;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    a {
+        color: var(--cor-clara) !important;
+    }
+}

@@ -1,4 +1,4 @@
-main {
+﻿main {
     display: grid;
     grid-template-columns: repeat(6, 1fr);
     grid-template-rows: 60rem;
@@ -10,24 +10,24 @@ main {
 .banner {
     grid-row: 1;
     margin-top: 1.25rem;
-    background-color: rgba(4, 121, 255, 0.2);
-    border: 0.2rem #000 solid;
+    background-color: var(--cor-primaria-transparente);
+    border: 0.2rem var(--cor-secundaria) solid;
     transition: background-color 0.7s, border-color 0.2s, scale 0.2s;
 }
 
 .banner-esquerdo {
     grid-column: 1;
-    background: url(./imagens/005.jpg) no-repeat center / cover;
+    background: url(./imagens/005-jpg.webp) no-repeat center / cover;
 }
 
 .banner-direito {
     grid-column: 6;
-    background: url(./imagens/006.jpg) no-repeat center / cover;
+    background: url(./imagens/006.webp) no-repeat center / cover;
 }
 
 .banner:hover {
     scale: 1.05;
-    border-color: rgba(4, 121, 255, 0.5);
+    border-color: var(--cor-primaria-transparente-forte);
 }
 
 #biografia {
@@ -67,11 +67,11 @@ main {
     justify-self: center;
     width: 75%;
     height: 0.2rem;
-    background-color: rgb(0, 153, 255);
+    background-color: var(--cor-linha);
 }
 
 #artigo1 {
-    background-color: rgba(4, 121, 255, 0.2);
+    background-color: var(--cor-primaria-transparente);
     border-start-start-radius: 4rem;
     z-index: 1;
     grid-column: 1 / 2;
@@ -102,9 +102,9 @@ main {
     width: 8rem;
     height: 3.2rem;
     margin: 1rem 0 0 auto;
-    background-color: #000;
+    background-color: var(--cor-secundaria);
     border-radius: 0.75rem;
-    color: #fff;
+    color: var(--cor-texto-secundario);
     text-decoration: none;
     font-size: 1rem;
     transition: font-size 0.2s, background-color 0.7s, color 0.2s;
@@ -112,8 +112,8 @@ main {
 
 #artigo1 a:hover {
     font-size: 1.5rem;
-    background-color: rgb(229, 230, 230);
-    color: #3687e4;
+    background-color: var(--cor-clara);
+    color: var(--cor-primaria);
 }
 
 #div1 {
@@ -135,7 +135,7 @@ main {
         grid-row: 1;
         grid-template-columns: 1fr;
         justify-items: stretch;
-        max-width: 50rem;
+        max-width: 90vw;
     }
 
     #biografia-titulo {
@@ -149,8 +149,6 @@ main {
         grid-column: 1;
         grid-row: auto;
         border-radius: 0;
-        border-start-start-radius: 4rem;
-        border-start-end-radius: 4rem;
     }
 
     #artigo1 h3 {
@@ -176,8 +174,6 @@ main {
 
     #biografia #div1 {
         border-radius: 0;
-        border-end-start-radius: 4rem;
-        border-end-end-radius: 4rem;
     }
 
     #biografia::after {

@@ -1,4 +1,4 @@
-header {
+﻿header {
     padding: 0 0.5vw;
     margin: 0 auto;
     display: flex;
@@ -6,8 +6,8 @@ header {
     align-items: stretch;
     gap: clamp(0.5rem, 8vw, 15rem);
     font-family: cursive;
-    color: #000;
-    text-shadow: 0.2rem 0.09rem 0.18rem rgb(0, 102, 255);
+    color: var(--cor-texto);
+    text-shadow: 0.2rem 0.09rem 0.18rem var(--cor-sombra-texto);
 }
 
 #nome {
@@ -37,7 +37,7 @@ nav {
 .header-menu li:hover,
 #nome:hover {
     text-shadow: 0 0 0 transparent;
-    border-bottom: #000 solid 0.25rem;
+    border-bottom: var(--cor-secundaria) solid 0.25rem;
 }
 
 @media (max-width: 800px) {
