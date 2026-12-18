@@ -171,6 +171,6 @@
 
 @media (prefers-color-scheme: dark) {
     a {
-        color: var(--cor-clara) ;
+        color: var(--cor-clara);
     }
 }
