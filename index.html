@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lucas Fanes</title>
-    <link rel="stylesheet" href="./style.min.css">
+    <link rel="stylesheet" href="./style.css">
     <link rel="icon" href="./imagens/favicon.svg" type="image/svg+xml">
     <meta name="description" content="Página pessoal de Lucas Fanes, apresentando sua biografia, projetos e informações de contato.">
 
@@ -21,7 +21,6 @@
             <ul class="header-menu">
                 <li><a href="#contato">Contato</a></li>
                 <li><a href="#curriculo">Currículo</a></li>
-                <li><a href="#projetos">Projetos</a></li>
             </ul>
         </nav>
     </header>
@@ -31,7 +30,7 @@
         <section id="biografia" aria-labelledby="biografia-titulo">
             <h2 id="biografia-titulo">Biografia</h2>
 
-            <article id="artigo1">
+            <article id="artigo1" class="artigo-p">
                 <div>
                     <h3>Sobre Mim</h3>
                     <p>Olá, pessoal! Tudo bem?</p>
@@ -39,7 +38,7 @@
                     <p>Sempre gostei de jogar jogos e programar, conheço diversas linguagens de programação, como SQL, HTML e CSS, Java e Python.</p>
                     <p>Esse site é um dos meus projetos que aprendi durante alguns cursos.</p>
                     <p>Caso fique interessado por algum de meus projetos, pode me chamar ou mandar um feedback no LinkedIn.</p>
-                    <a href="https://www.linkedin.com/in/seu-perfil" target="_blank" rel="noopener">LinkedIn</a>
+                    <a idhref="https://www.linkedin.com/in/seu-perfil" target="_blank" rel="noopener">LinkedIn</a>
                 </div>
             </article>
 
@@ -78,18 +77,66 @@
                 <div>
                     <img src="./imagens/010.webp" alt="Imagem de um jogo de ação">
                 </div>
-                <h4>Five Nights at Freddy's</h4> 
+                <h4>Gears of War</h4> 
             </div>
         </div>
 
-        <article id="artigo2">
-            <div>
-                <h3>Meus Jogos Favoritos</h3>
-                <p>Esses são alguns dos meus jogos favoritos, que eu mais gosto de jogar. Eu gostava bastante de jogar Fnaf em 2014,
-                e meu jogo favorito da franquia é o 4 jogo. Já CS2 eu jogava desde o CS:GO e minha maior patente foi AK. Sobre 
+        <article class="artigo-p">
+                <h2>Meus Jogos Favoritos</h2>
+                <p>Esses são alguns dos meus jogos favoritos, que eu mais gosto de jogar. Eu gostava bastante de jogar Gears of War em meu Xbox 360 no modo cooperativo com meu irmão,
+                e meu jogo favorito da franquia é o Judgment. Já CS2 eu jogava desde o CS:GO e minha maior patente foi AK. Sobre 
                 Sonic Adventures 2, eu gosto bastente por ser um jogo que precisa concluir objetivos e ser um jogo bem repetitivo.
                 Gosto também de Terraria por sem um jogo com mecânicas extremamentes boas, e com vários itens, gosto bastante deste em específico. </p>
         </article>
+    </section>
+    <section id="curriculo" aria-labelledby="curriculo-titulo">
+        <h2 id="curriculo-titulo" class="artigo-p">Bagagem Técnica</h2>
+            <aside aria-label="competencias" class="competencias">
+                <ul class="tecnico">
+                    <li>SQL</li>
+                    <li>HTML e CSS</li>
+                    <li>Java</li>
+                    <li>Python</li>
+                    <li>Inglês B1</li>
+                </ul>
+            </aside>
+            <article id="artigo2" aria-label="Sobre minha aprendizagem" class="artigo-p">
+                <p>Aprendi a programar principalmente lendo livros didáticos. Eu li Java Head First, e SQL Head First, para aprender MySQL, Postgree e Java.
+                    Para HTML e CSS eu fiz o curso online da Origamid, pois não encontrei livros didáticos que eu entendesse completamente para à linguagem.
+                    Me considero uma pessoa autodidata, que acredita que o conhecimento vem quando você o procura. 
+                </p>
+            </article>
+            <div>
+                <ul id="curriculo-container-imgs">
+                    <li class="jogos-item">
+                        <div>
+                            <img src="./imagens/011.webp" alt="Head First Java">
+                        </div>
+                        <h4>Head First Java</h4>
+                    </li>
+                    <li class="jogos-item" id="SQL">
+                        <div>
+                            <img src="./imagens/012.webp" alt="Head First SQL">
+                        </div>
+                        <h4>Head First SQL</h4>
+                    </li>
+                    <li class="jogos-item">
+                        <div>
+                            <img src="./imagens/013.webp" alt="Origamid">
+                        </div>
+                        <h4>Origamid</h4>
+                    </li>
+                </ul>
+            </div>
+            <footer id="contato" class="artigo-p" aria-labelledby="contato-titulo">
+                <aside id="footer" class="competencias">
+                    <ul class="tecnico">
+                        <li><a href="mailto:lucasfanes@gmail.com">lucasfanes@gmail.com</a></li>
+                        <li><a href="https://www.linkedin.com/in/seu-perfil" target="_blank">LinkedIn</a></li>
+                        <li><a href="https://www.github.com/seu-perfil" target="_blank">GitHub</a></li>
+                    </ul>
+                </aside>
+            </footer>
     </section>
 </body>
 </html>

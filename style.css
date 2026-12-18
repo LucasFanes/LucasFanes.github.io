@@ -1,6 +1,7 @@
 ﻿@import './header.css';
 @import './sobre-mim.css';
 @import './jogos.css';
+@import './tecnico.css';
 
 :root {
     --cor-primaria: #3687e4;

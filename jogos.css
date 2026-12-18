@@ -95,26 +95,27 @@
     color: var(--cor-primaria);
 }
 
-#artigo2 {
-    text-align: justify;
+.artigo-p {
+    text-align: center;
     margin: 0 auto;
     max-width: 150ch;
     padding: 0 2rem;
-}
-
-#artigo2 h3 {
-    font-size: 1.7em;
-    text-align: center;
-    margin-bottom: 0.5rem;
-}
-
-#artigo2 p {
-    font-size: 1.5rem;
-    hyphens: none;
-    max-width: 80vw;
-    text-align: center;
+    text-align: justify;
     hyphens: auto;
+    font-family: system-ui;
+    font-weight: normal;
 }
+
+.artigo-p h2,
+.artigo-p h3 {
+    text-align: center;
+}
+
+.artigo-p p {
+    font-size: 1.5rem;
+    text-align: center;
+}
+
 
 @media (width < 1200px) {
 
@@ -159,10 +160,17 @@
     #artigo2 p {
         font-size: 1.1rem;
     }
+
+    #artigo1 div > a {
+        font-size: 1rem;
+        padding: 0rem 3rem;
+        max-height: 1.5rem;
+        margin: 1rem auto;
+    }
 }
 
 @media (prefers-color-scheme: dark) {
     a {
-        color: var(--cor-clara) !important;
+        color: var(--cor-clara) ;
     }
 }
