@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lucas Fanes</title>
-    <link rel="stylesheet" href="./style.min.css">
+    <link rel="stylesheet" href="./style.css">
     <link rel="icon" href="./imagens/favicon.svg" type="image/svg+xml">
     <meta name="description" content="Página pessoal de Lucas Fanes, apresentando sua biografia, projetos e informações de contato.">
 
@@ -15,128 +15,138 @@
 
 </head>
 <body>
-    <header>
-        <h1 id="nome">Lucas Fanes</h1>
-        <nav aria-label="Links" id="nav1">
-            <ul class="header-menu">
-                <li><a href="#contato">Contato</a></li>
-                <li><a href="#curriculo">Currículo</a></li>
+    <header class="cabecalho flex-centro">
+        <h1 class="alinhar-centro sublinhar-hover">Lucas Fanes</h1>
+        <nav aria-label="Links" class="flex ocultar-celular">
+            <ul class="menu flex">
+                <li class="flex sublinhar-hover"><a class="link-limpo" href="#contato">Contato</a></li>
+                <li class="flex sublinhar-hover"><a class="link-limpo" href="#curriculo">Currículo</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
+    <main class="pagina-grade centralizar">
         <aside class="banner banner-esquerdo"></aside>
-        <section id="biografia" aria-labelledby="biografia-titulo">
-            <h2 id="biografia-titulo">Biografia</h2>
+        <section id="biografia" class="biografia relativo" aria-labelledby="biografia-titulo">
+            <h2 id="biografia-titulo" class="biografia-titulo relativo texto-centro">Biografia</h2>
 
-            <article id="artigo1" class="artigo-p">
+            <article class="texto-corrido centralizar fonte-sistema">
                 <div>
-                    <h3>Sobre Mim</h3>
-                    <p>Olá, pessoal! Tudo bem?</p>
-                    <p>Vou contar um pouco sobre mim aqui, espero que gostem. =)</p>
-                    <p>Sempre gostei de jogar jogos e programar, conheço diversas linguagens de programação, como SQL, HTML e CSS, Java e Python.</p>
-                    <p>Esse site é um dos meus projetos que aprendi durante alguns cursos.</p>
-                    <p>Caso fique interessado por algum de meus projetos, pode me chamar ou mandar um feedback no LinkedIn.</p>
-                    <a href="https://www.linkedin.com/in/lucas-dalla-rosa-fanes/" target="_blank">LinkedIn</a>
+                    <h3 class="subtitulo texto-centro">Sobre Mim</h3>
+                    <p class="paragrafo paragrafo-pequeno texto-centro">Olá, pessoal! Tudo bem?</p>
+                    <p class="paragrafo paragrafo-pequeno texto-centro">Vou contar um pouco sobre mim aqui, espero que gostem. =)</p>
+                    <p class="paragrafo paragrafo-pequeno texto-centro">Sempre gostei de jogar jogos e programar, conheço diversas linguagens de programação, como SQL, HTML e CSS, Java e Python.</p>
+                    <p class="paragrafo paragrafo-pequeno texto-centro">Esse site é um dos meus projetos que aprendi durante alguns cursos.</p>
+                    <p class="paragrafo paragrafo-pequeno texto-centro">Caso fique interessado por algum de meus projetos, pode me chamar ou mandar um feedback no LinkedIn.</p>
+                    <a href="https://www.linkedin.com/in/lucas-dalla-rosa-fanes/" target="_blank" class="botao flex-centro itens-centro sem-sublinhado">LinkedIn</a>
                 </div>
             </article>
 
-            <div id="div1">
+            <div class="biografia-foto relativo">
                 <img src="./imagens/004.webp" alt="Pinguim caminhando na neve">
             </div>
         </section>
 
         <aside class="banner banner-direito"></aside>
     </main>
-    <section id="jogos" aria-labelledby="jogos-titulo">
-        <h2 id="jogos-titulo">Jogos</h2>
+    <section id="jogos" class="secao-jogos" aria-labelledby="jogos-titulo">
+        <h2 id="jogos-titulo" class="faixa-titulo largura-90 flex-centro itens-centro centralizar fonte-sistema texto-centro texto-cinza-gelo">Jogos</h2>
 
-        <div class="jogos-container" aria-label="Lista de jogos" aria-labelledby="jogos-lista">
-            <ul id="jogos-lista">
-                <li class="jogos-item" id="sonic">
-                    <div>
-                        <img src="./imagens/007.webp" alt="Imagem de um jogo de corrida">
+        <div class="jogos-grade largura-90" aria-label="Lista de jogos" aria-labelledby="jogos-lista">
+            <ul id="jogos-lista" class="jogos-lista">
+                <li class="cartao">
+                    <div class="cartao-moldura relativo">
+                        <img class="imagem-preenche" src="./imagens/007.webp" alt="Imagem de um jogo de corrida">
                     </div>
-                    <h4>Sonic Adventures 2</h4>
+                    <h4 class="texto-centro">Sonic Adventures 2</h4>
                 </li>
-                <li class="jogos-item">
-                    <div>
-                        <img src="./imagens/008.webp" alt="Imagem de um jogo de aventura">
+                <li class="cartao ocultar-tablet">
+                    <div class="cartao-moldura relativo">
+                        <img class="imagem-preenche" src="./imagens/008.webp" alt="Imagem de um jogo de aventura">
                     </div>
-                    <h4>CS2</h4>
+                    <h4 class="texto-centro">CS2</h4>
                 </li>
-                <li class="jogos-item">
-                    <div>
-                        <img src="./imagens/009.webp" alt="Imagem de um jogo de estratégia">
+                <li class="cartao ocultar-tablet">
+                    <div class="cartao-moldura relativo">
+                        <img class="imagem-preenche" src="./imagens/009.webp" alt="Imagem de um jogo de estratégia">
                     </div>
-                    <h4>Terraria</h4>
+                    <h4 class="texto-centro">Terraria</h4>
                 </li>
             </ul>
-            <div class="jogos-item">
-                <div>
-                    <img src="./imagens/010.webp" alt="Imagem de um jogo de ação">
+            <div class="cartao ocultar-tablet">
+                <div class="cartao-moldura relativo">
+                    <img class="imagem-4x3" src="./imagens/010.webp" alt="Imagem de um jogo de ação">
                 </div>
-                <h4>Gears of War</h4> 
+                <h4 class="texto-centro">Gears of War</h4> 
             </div>
         </div>
 
-        <article class="artigo-p">
-                <h2>Meus Jogos Favoritos</h2>
-                <p>Esses são alguns dos meus jogos favoritos, que eu mais gosto de jogar. Eu gostava bastante de jogar Gears of War em meu Xbox 360 no modo cooperativo com meu irmão,
+        <article class="texto-corrido centralizar fonte-sistema">
+                <h2 class="titulo-texto texto-centro">Meus Jogos Favoritos</h2>
+                <p class="paragrafo texto-centro">Esses são alguns dos meus jogos favoritos, que eu mais gosto de jogar. Eu gostava bastante de jogar Gears of War em meu Xbox 360 no modo cooperativo com meu irmão,
                 e meu jogo favorito da franquia é o Judgment. Já CS2 eu jogava desde o CS:GO e minha maior patente foi AK. Sobre 
                 Sonic Adventures 2, eu gosto bastente por ser um jogo que precisa concluir objetivos e ser um jogo bem repetitivo.
                 Gosto também de Terraria por sem um jogo com mecânicas extremamentes boas, e com vários itens, gosto bastante deste em específico. </p>
         </article>
     </section>
-    <section id="curriculo" aria-labelledby="curriculo-titulo">
-        <h2 id="curriculo-titulo" class="artigo-p">Bagagem Técnica</h2>
-            <aside aria-label="competencias" class="competencias">
-                <ul class="tecnico">
-                    <li>SQL</li>
-                    <li>HTML e CSS</li>
-                    <li>Java</li>
-                    <li>Python</li>
-                    <li>Inglês B1</li>
+    <section id="curriculo" class="secao-curriculo" aria-labelledby="curriculo-titulo">
+        <h2 id="curriculo-titulo" class="texto-corrido centralizar fonte-sistema texto-centro margem-base-3">Bagagem Técnica</h2>
+            <aside aria-label="competencias" class="competencias lista-etiquetas flex-centro centralizar fonte-sistema">
+                <ul class="etiquetas flex">
+                    <li class="etiqueta">SQL</li>
+                    <li class="etiqueta">HTML e CSS</li>
+                    <li class="etiqueta">Java</li>
+                    <li class="etiqueta">Python</li>
+                    <li class="etiqueta">Inglês B1</li>
                 </ul>
             </aside>
-            <article id="artigo2" aria-label="Sobre minha aprendizagem" class="artigo-p">
-                <p>Aprendi a programar principalmente lendo livros didáticos. Eu li Java Head First, e SQL Head First, para aprender MySQL, Postgree e Java.
+            <article aria-label="Sobre minha aprendizagem" class="texto-corrido largura-90 centralizar fonte-sistema margem-topo-3">
+                <p class="paragrafo paragrafo-medio texto-centro">Aprendi a programar principalmente lendo livros didáticos. Eu li Java Head First, e SQL Head First, para aprender MySQL, Postgree e Java.
                     Para HTML e CSS eu fiz o curso online da Origamid, pois não encontrei livros didáticos que eu entendesse completamente para à linguagem.
                     Me considero uma pessoa autodidata, que acredita que o conhecimento vem quando você o procura. 
                 </p>
             </article>
             <div>
-                <ul id="curriculo-container-imgs">
-                    <li class="jogos-item">
-                        <div>
-                            <img src="./imagens/011.webp" alt="Head First Java">
+                <ul class="livros-grade centralizar">
+                    <li class="cartao">
+                        <div class="cartao-moldura relativo">
+                            <img class="imagem-inteira" src="./imagens/011.webp" alt="Head First Java">
                         </div>
-                        <h4>Head First Java</h4>
+                        <h4 class="texto-centro">Head First Java</h4>
                     </li>
-                    <li class="jogos-item" id="SQL">
-                        <div>
-                            <img src="./imagens/012.webp" alt="Head First SQL">
+                    <li class="cartao descer-5">
+                        <div class="cartao-moldura relativo">
+                            <img class="imagem-inteira" src="./imagens/013.webp" alt="Origamid">
                         </div>
-                        <h4>Head First SQL</h4>
+                        <h4 class="texto-centro">Origamid</h4>
                     </li>
-                    <li class="jogos-item">
-                        <div>
-                            <img src="./imagens/013.webp" alt="Origamid">
+                    <li class="cartao">
+                        <div class="cartao-moldura relativo">
+                            <img class="imagem-inteira" src="./imagens/012.webp" alt="Head First SQL">
                         </div>
-                        <h4>Origamid</h4>
+                        <h4 class="texto-centro">Head First SQL</h4>
                     </li>
                 </ul>
             </div>
-            <footer id="contato" class="artigo-p" aria-labelledby="contato-titulo">
-                <aside id="footer" class="competencias">
-                    <ul class="tecnico">
-                        <li><p>lucasfanes@gmail.com</p></li>
-                        <li><a href="https://www.linkedin.com/in/lucas-dalla-rosa-fanes/" target="_blank">LinkedIn</a></li>
-                        <li><a href="https://github.com/LucasFanes" target="_blank">GitHub</a></li>
-                    </ul>
-                </aside>
-            </footer>
+    </section>
+    <section class="secao-rodape">
+        <footer id="contato" class="texto-corrido centralizar fonte-sistema flex-centro" aria-labelledby="contato-titulo">
+            <h2 class="texto-centro">Contato</h2>
+            <p class="texto-centro margem-base-3">Entre em contato comigo.</p>
+            <aside class="rodape lista-etiquetas flex-centro centralizar fonte-sistema">
+                <ul class="contatos etiquetas flex em-linha">
+                    <li class="etiqueta flex-centro itens-centro">
+                        <a href="mailto:lucasfanes@gmail.com" aria-label="E-mail"><img class="icone-social" src="./imagens/016.webp" alt=""></a>
+                    </li>
+                    <li class="etiqueta flex-centro itens-centro">
+                        <a href="https://www.linkedin.com/in/lucas-dalla-rosa-fanes/" target="_blank" aria-label="LinkedIn"><img class="icone-social" src="./imagens/015.webp" alt=""></a>
+                    </li>
+                    <li class="etiqueta flex-centro itens-centro">
+                        <a href="https://github.com/LucasFanes" target="_blank" aria-label="GitHub"><img class="icone-social icone-escuro" src="./imagens/017.svg" alt=""></a>
+                    </li>
+                </ul>
+            </aside>
+        </footer>
     </section>
 </body>
 </html>
